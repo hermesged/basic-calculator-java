@@ -1,6 +1,7 @@
 package com.hermes;
 
 import java.util.Scanner;
+import java.util.concurrent.ExecutionException;
 
 public class Calculator
 {
@@ -41,6 +42,8 @@ public class Calculator
             System.out.print("Unknown operation");
         }
 
+        }catch (Execution e){
+            System.out.println("Enter a valid number");
         }
     }
 }
