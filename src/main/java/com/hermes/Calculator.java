@@ -39,7 +39,7 @@ public class Calculator
                 default -> System.out.print("Unknown operation");
             }
 
-        }catch (Execution e){
+        }catch (Exception e){
             System.out.println("Enter a valid number");
         }
     }
