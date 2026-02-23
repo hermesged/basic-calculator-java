@@ -25,7 +25,7 @@ public class Calculator
         String operation = scanner.nextLine();
 
         if(operation=="/"){
-            if(number2 = 0 ){
+            if(number2 == 0 ){
                 System.out.print("Error, the denominator shouldn't be null");
             }
             else{
