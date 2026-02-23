@@ -5,6 +5,26 @@ import java.util.concurrent.ExecutionException;
 
 public class Calculator
 {
+
+    public static double calculate(double number1, double number2, String operation){
+
+        switch(operation){
+            case "/" -> {
+                if(number2 == 0 ){
+                System.out.print("Error, the denominator shouldn't be null");
+                }else{
+                    result = number1/number2;
+                }
+            }
+            case "+" -> result = number1+number2;
+            case "-" ->result = number1-number2;
+            case "*" -> result = number1*number2;
+            default -> System.out.print("Unknown operation");
+        }
+
+        return result;
+    }
+
     public static void main( String[] args )
     {
         try(Scanner scanner = new Scanner(System.in)){
@@ -25,19 +45,12 @@ public class Calculator
 
             String operation = scanner.nextLine();
 
-            switch(operation){
-                case "/" -> {
-                    if(number2 == 0 ){
-                    System.out.print("Error, the denominator shouldn't be null");
-                    }else{
-                        System.out.print("The result is " + (number1/number2));
-                    }
-                }
-                case "+" -> System.out.print("The result is " + (number1+number2));
-                case "-" -> System.out.print("The result is " + (number1-number2));
-                case "*" -> System.out.print("The result is " + (number1*number2));
-                default -> System.out.print("Unknown operation");
-            }
+            double result;
+
+            result = calculate(number1, number2, operation);
+
+            System.out.println("The result is " + result);
+
 
         }catch (Exception e){
             System.out.println("Enter a valid number");
