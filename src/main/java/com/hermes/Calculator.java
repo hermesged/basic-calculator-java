@@ -6,23 +6,22 @@ import java.util.concurrent.ExecutionException;
 public class Calculator
 {
 
-    public static double calculate(double number1, double number2, String operation){
+    public static double calculate(double number1, double number2, String operation) throws Exception{
 
-        switch(operation){
+       return switch(operation){
             case "/" -> {
                 if(number2 == 0 ){
-                System.out.print("Error, the denominator shouldn't be null");
+                    throw new ArithmeticException("The denominator shouldn't be null");
                 }else{
-                    result = number1/number2;
+                    yield number1/number2;
                 }
             }
-            case "+" -> result = number1+number2;
-            case "-" ->result = number1-number2;
-            case "*" -> result = number1*number2;
-            default -> System.out.print("Unknown operation");
-        }
+            case "+" -> number1+number2;
+            case "-" -> number1-number2;
+            case "*" -> number1*number2;
+            default -> throw new Exception("Unknown operation");
+        };
 
-        return result;
     }
 
     public static void main( String[] args )
@@ -51,9 +50,10 @@ public class Calculator
 
             System.out.println("The result is " + result);
 
-
+        }catch (ArithmeticException e){
+            System.out.println("Error: " + e.getMessage());
         }catch (Exception e){
-            System.out.println("Enter a valid number");
+            System.out.println("Enter a valid data");
         }
     }
 }
