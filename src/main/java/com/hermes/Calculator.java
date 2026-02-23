@@ -6,7 +6,7 @@ public class Calculator
 {
     public static void main( String[] args )
     {
-        Scanner scanner = new Scanner(System.in);
+        try(Scanner scanner = new Scanner(System.in)){
 
         System.out.println("""   
 
@@ -39,5 +39,6 @@ public class Calculator
             System.out.print("The resutt is " + (number1*number2));
         }
 
+        }
     }
 }
