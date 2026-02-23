@@ -24,18 +24,18 @@ public class Calculator
 
         String operation = scanner.nextLine();
 
-        if(operation=="/"){
+        if(operation.equals("/")){
             if(number2 == 0 ){
                 System.out.print("Error, the denominator shouldn't be null");
             }
             else{
                 System.out.print("The result is " + (number1/number2));
             }
-        }else if(operation == "+"){
+        }else if(operation.equals("+")){
             System.out.print("The result is " + (number1+number2));
-        }else if(operation == "-"){
+        }else if(operation.equals("-")){
             System.out.print("The result is " + (number1-number2));
-        }else if(operation == "*"){
+        }else if(operation.equals("*")){
             System.out.print("The resutt is " + (number1*number2));
         }else{
             System.out.print("Unknown operation");
