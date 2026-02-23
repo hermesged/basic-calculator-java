@@ -1,0 +1,43 @@
+package com.hermes;
+
+import java.util.Scanner;
+
+public class Calculator
+{
+    public static void main( String[] args )
+    {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("""   
+
+
+            Welcome in my calculator program.
+        """);
+        System.out.print("Enter the first number: ");
+        double number1 = scanner.nextDouble();
+        System.out.print("Enter the second number: ");
+        double number2 = scanner.nextDouble();
+
+        scanner.nextLine();
+
+        System.out.print("Which operation do you want to do ? (+, -, *, /): ");
+
+        String operation = scanner.nextLine();
+
+        if(operation=="/"){
+            if(number2 = 0 ){
+                System.out.print("Error, the denominator shouldn't be null");
+            }
+            else{
+                System.out.print("The result is " + (number1/number2));
+            }
+        }else if(operation == "+"){
+            System.out.print("The result is " + (number1+number2));
+        }else if(operation == "-"){
+            System.out.print("The result is " + (number1-number2));
+        }else if(operation == "*"){
+            System.out.print("The resutt is " + (number1*number2));
+        }
+
+    }
+}
