@@ -36,7 +36,7 @@ public class Calculator
         }else if(operation.equals("-")){
             System.out.print("The result is " + (number1-number2));
         }else if(operation.equals("*")){
-            System.out.print("The resutt is " + (number1*number2));
+            System.out.print("The result is " + (number1*number2));
         }else{
             System.out.print("Unknown operation");
         }
